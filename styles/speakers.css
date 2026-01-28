@@ -1,0 +1,55 @@
+@import "./base.css";
+
+.shopping-cart-icon--primary path {
+    fill: var(--color-primary);
+}
+
+.speakers .main__title {
+    font-size: 98px;
+}
+/* speaker card styling */
+.speakers__wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 50px;
+    row-gap: 50px;
+}
+.speaker__wrapper {
+    max-width: 300px;
+}
+.speaker__photo {
+    width: 310px;
+    height: 310px;
+    object-fit: cover;
+    margin-bottom: 36px;
+}
+.speaker__photo-top {
+    object-position: top;
+}
+.speaker__name {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.speaker__company {
+    font-size: 24px;
+    margin-bottom: 32px;
+}
+.speaker__bio {
+    font-size: 20px;
+}
+.speaker__company,
+.speaker__bio {
+    color: var(--color-text-on-secondary);
+}
+
+@media (width < 650px) {
+    .speakers__wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (width < 820px) {
+    .nav {
+        background-color: var(--color-text-on-primary);
+    }
+}
